@@ -1,19 +1,20 @@
 // Ejercio 3
 async function obtenerTitulosDePosts(): Promise<string[]> {
-    return fetch("https://jsonplaceholder.typicode.com/posts")
-      .then(respuesta => {
-        if (!respuesta.ok) {
-          throw new Error(`Error en la petición: ${respuesta.status}`);
-        }
-        return respuesta.json();
-      })
-      .then((datos: { title: string }[]) => {
-        // Extraemos los títulos
-        return datos.map(post => post.title);
-      })
-      .catch(error => {
-        throw new Error(`No se pudieron obtener los posts: ${(error as Error).message}`);
-      });
+    try {
+      const titulo = await fetch("https://jsonplaceholder.typicode.com/posts");
+      
+      if (!titulo.ok) {
+        throw new Error(`Error en la petición: ${titulo.status}`);
+      }
+  
+      const data = await titulo.json();
+      
+      const titulos: string[] = data.map((post: { title: string }) => post.title + "\n");
+  
+      return titulos;
+    } catch (error) {
+      throw new Error(`No se pudieron obtener los posts: ${(error as Error).message}`);
+    }
   }
    
   // Ejemplo de uso:
