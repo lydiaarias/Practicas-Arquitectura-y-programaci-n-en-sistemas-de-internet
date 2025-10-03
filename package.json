@@ -1,17 +1,18 @@
 {
-  "name": "curso2526",
+  "name": "PRACTICA 1 (BACK)",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node index.ts",
+    "start": "ts-node Ejercicio1.ts",
     "build": "tsc",
-    "dev": "nodemon --exec ts-node index.ts"
+    "dev": "nodemon --exec ts-node Ejercicio1.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "type": "module",
   "devDependencies": {
     "@types/axios": "^0.9.36",
     "@types/node": "^24.5.2",
