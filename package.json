@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node Ejercicio2.ts",
+    "start": "ts-node Ejercicio3.ts",
     "build": "tsc",
-    "dev": "nodemon --exec ts-node Ejercicio2.ts"
+    "dev": "nodemon --exec ts-node Ejercicio3.ts"
   },
   "keywords": [],
   "author": "",
