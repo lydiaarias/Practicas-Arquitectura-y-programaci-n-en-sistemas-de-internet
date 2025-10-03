@@ -9,7 +9,7 @@ interface Usuario {
     // Tu código aquí
     return usuarios.reduce((acumulador, valorActual) => {
       if (valorActual.id <= 5) {
-        return acumulador + "Nombre: " + valorActual.name + ", Username: "+ valorActual.username ;
+        return acumulador + "Nombre: " + valorActual.name + ", Username: "+ valorActual.username+ " " ;
       }
       return acumulador;
     }, "");
