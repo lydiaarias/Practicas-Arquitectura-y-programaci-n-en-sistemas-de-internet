@@ -9,8 +9,7 @@ interface Usuario {
     // Tu código aquí
     return usuarios.reduce((acumulador, valorActual) => {
       if (valorActual.id <= 5) {
-        const transformado = `Nombre: ${valorActual.name}, Username: ${valorActual.username}`;
-        return acumulador === "" ? transformado : `${acumulador}, ${transformado}`;
+        return acumulador + "Nombre: " + valorActual.name + ", Username: "+ valorActual.username ;
       }
       return acumulador;
     }, "");
