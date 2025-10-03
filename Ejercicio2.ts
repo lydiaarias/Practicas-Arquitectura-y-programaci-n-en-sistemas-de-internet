@@ -25,3 +25,6 @@ interface Usuario {
    
   const resultadoProcesado = procesarUsuarios(usuariosDePrueba);
   console.log(`Resultado procesado: ${resultadoProcesado}`); // Debería imprimir "Nombre: Juan, Username: juanito, Nombre: Maria, Username: mariita"
+
+  // Ejercicio 3
+  
